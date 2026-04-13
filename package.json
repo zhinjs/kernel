@@ -21,7 +21,7 @@
     "test": "vitest run --config ../../vitest.config.ts"
   },
   "dependencies": {
-    "@zhin.js/logger": "workspace:*",
+    "@zhin.js/logger": "^0.1.52",
     "@zhin.js/schema": "workspace:*",
     "croner": "^9.1.0",
     "yaml": "^2.3.4",
